@@ -1,0 +1,29 @@
+PS D:\Codebase> python projection_208.py
+Roll number = 208,  N = 8,  d = 50 + N = 58
+Centre of projection = (0, 0, -58)
+
+1. ORTHOGRAPHIC projection (x, y):
+  V1: (  -40.000,   -40.000)
+  V2: (   40.000,   -40.000)
+  V3: (   40.000,    40.000)
+  V4: (  -40.000,    40.000)
+  V5: (  -40.000,   -40.000)
+  V6: (   40.000,   -40.000)
+  V7: (   40.000,    40.000)
+  V8: (  -40.000,    40.000)
+
+2. PERSPECTIVE projection (x/w, y/w):
+  V1: (  -23.673,   -23.673)   w = 1.690
+  V2: (   23.673,   -23.673)   w = 1.690
+  V3: (   23.673,    23.673)   w = 1.690
+  V4: (  -23.673,    23.673)   w = 1.690
+  V5: (  -13.034,   -13.034)   w = 3.069
+  V6: (   13.034,   -13.034)   w = 3.069
+  V7: (   13.034,    13.034)   w = 3.069
+  V8: (  -13.034,    13.034)   w = 3.069
+
+3. MEASUREMENTS
+  Orthographic: front width =   80.000   back width =   80.000   back/front = 1.000
+  Perspective : front width =   47.347   back width =   26.067   back/front = 0.551
+
+Figure saved to: figures\projection_208.png
